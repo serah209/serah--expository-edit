@@ -1,0 +1,97 @@
+/*UNIVERSAL RESET*/
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 220px 1fr 200px; /*side-bar | article | aside*/
+    grid-template-rows: auto 1fr auto; /*header | main | footer*/
+    grid-template-areas: 
+    "header header header"
+    "side-bar main aside"
+    "side-bar main article"
+    "footer footer footer";
+    gap: 15px;
+    border: 2px solid rgb(27, 27, 27);
+    padding: 15px;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+header{
+    grid-area: header;
+    background-image:linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.1)), url(images/imgheader.jpg) ;
+    background-position: center;
+    background-size: cover;
+    padding: 40px;
+    border-bottom: 2px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+}
+div .computer{
+    flex-direction: row;
+}
+header h2{
+    color: blue;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav{
+    display: flex;
+    align-items: flex-end;
+}
+nav a{
+    text-decoration: none;
+    color: blue;
+    margin: 2px 4px;
+
+}
+
+.side-bar{
+    text-align: center;
+    padding: 15px;
+    background-color: #fffbcc;
+    grid-area: side-bar;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.share{
+    margin: 10px 0;
+}
+.side-bar p{
+    display: flex;
+    flex-direction: row;
+}
+
+main{
+    background-color: #f0f0f0;
+    grid-area: main;
+    padding: 40px;
+    border-radius: 5px;
+}
+main p{
+    flex-direction: row;
+}
+aside{
+    background-color: #f0f0f0;
+    grid-area: aside;
+    text-align: center;
+    border-radius: 5px;
+    align-items: center;
+}
+footer{
+    background-color: #ddd;
+    text-align: center;
+    font-size: 14px;
+    grid-area: footer;
+    padding: 10px;
+}
+article{
+    grid-area: article;
+
+}
+aside .back{
+    padding-left: 40px;
+    padding-top: 30px;
+
+}
